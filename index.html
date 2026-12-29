@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yamini Singh — Interactive Desktop CV &amp; AI/ML Portfolio</title>
+  <meta
+    name="description"
+    content="Interactive flat-lay portfolio of Yamini Singh — AI/ML Engineer, GenAI Developer, M.Tech CSE candidate at Thapar Institute, and published IGI Global co-author."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <!-- Subtle floating navigation bar -->
+  <header class="site-nav" id="siteNav" aria-label="Primary navigation">
+    <a href="#desk" class="nav-brand">
+      <span class="nav-dot" aria-hidden="true"></span>
+      <span>Yamini Singh</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+    </nav>
+    <a
+      href="assets/Yamini_Singh_Resume.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="nav-resume-btn"
+    >
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+      <span>Resume</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile dropdown drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#desk">Interactive Desk</a>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education &amp; Press</a>
+    <a href="assets/Yamini_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer" class="mobile-resume">Download Resume PDF ↗</a>
+  </div>
+
+  <main>
+    <!-- ============================================================
+         HERO: INTERACTIVE FLAT-LAY WOODEN DESK (Desktop CV style)
+         ============================================================ -->
+    <section class="desk-hero" id="desk" aria-label="Interactive desktop CV">
+      <div class="desk-surface">
+        <!-- Corner green potted succulent (matches top-right desk prop) -->
+        <div class="desk-succulent" aria-hidden="true">
+          <svg viewBox="0 0 280 280" width="280" height="280" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="leafMain" cx="35%" cy="30%" r="75%">
+                <stop offset="0%" stop-color="#8de24b" />
+                <stop offset="55%" stop-color="#48b42c" />
+                <stop offset="100%" stop-color="#206f1d" />
+              </radialGradient>
+              <radialGradient id="leafLight" cx="40%" cy="25%" r="75%">
+                <stop offset="0%" stop-color="#b5f466" />
+                <stop offset="60%" stop-color="#5ec933" />
+                <stop offset="100%" stop-color="#2d8420" />
+              </radialGradient>
+              <radialGradient id="leafDark" cx="45%" cy="35%" r="75%">
+                <stop offset="0%" stop-color="#56bd31" />
+                <stop offset="65%" stop-color="#2b7e1d" />
+                <stop offset="100%" stop-color="#174c14" />
+              </radialGradient>
+            </defs>
+            <g transform="translate(190, 88)">
+              <!-- Rim of white pot peeking underneath -->
+              <circle cx="0" cy="0" r="88" fill="#f2f3f0" stroke="#d5d8d1" stroke-width="4" />
+              <circle cx="0" cy="0" r="76" fill="#46382c" />
+              <!-- Outer leaves -->
+              <g>
+                <path d="M0,0 C-38,-22 -72,-60 -92,-102 C-52,-86 -18,-55 0,0Z" fill="url(#leafDark)" transform="rotate(140)" />
+                <path d="M0,0 C-40,-22 -76,-58 -108,-102 C-58,-88 -22,-55 0,0Z" fill="url(#leafDark)" transform="rotate(185)" />
+                <path d="M0,0 C-42,-20 -78,-58 -114,-98 C-62,-82 -24,-52 0,0Z" fill="url(#leafDark)" transform="rotate(230)" />
+                <path d="M0,0 C-38,-22 -72,-54 -105,-94 C-56,-78 -20,-48 0,0Z" fill="url(#leafDark)" transform="rotate(278)" />
+                <path d="M0,0 C-36,-20 -68,-54 -96,-90 C-54,-76 -20,-46 0,0Z" fill="url(#leafDark)" transform="rotate(322)" />
+                <path d="M0,0 C-38,-20 -72,-56 -102,-96 C-56,-80 -22,-50 0,0Z" fill="url(#leafDark)" transform="rotate(8)" />
+                <path d="M0,0 C-38,-22 -70,-54 -100,-92 C-56,-76 -22,-46 0,0Z" fill="url(#leafDark)" transform="rotate(52)" />
+                <path d="M0,0 C-38,-22 -70,-54 -96,-88 C-56,-76 -22,-46 0,0Z" fill="url(#leafDark)" transform="rotate(96)" />
+              </g>
+              <!-- Mid rosette layer -->
+              <g>
+                <path d="M0,0 C-32,-18 -64,-52 -84,-86 C-46,-72 -16,-44 0,0Z" fill="url(#leafMain)" transform="rotate(162)" />
+                <path d="M0,0 C-34,-18 -66,-54 -90,-90 C-48,-76 -16,-44 0,0Z" fill="url(#leafMain)" transform="rotate(208)" />
+                <path d="M0,0 C-32,-18 -64,-52 -86,-86 C-46,-72 -16,-44 0,0Z" fill="url(#leafMain)" transform="rotate(254)" />
+                <path d="M0,0 C-32,-18 -60,-50 -80,-82 C-44,-70 -16,-42 0,0Z" fill="url(#leafMain)" transform="rotate(300)" />
+                <path d="M0,0 C-32,-18 -62,-48 -82,-80 C-44,-68 -16,-42 0,0Z" fill="url(#leafMain)" transform="rotate(344)" />
+                <path d="M0,0 C-32,-18 -62,-50 -82,-82 C-44,-68 -16,-42 0,0Z" fill="url(#leafMain)" transform="rotate(28)" />
+                <path d="M0,0 C-32,-18 -60,-48 -80,-78 C-44,-66 -16,-40 0,0Z" fill="url(#leafMain)" transform="rotate(74)" />
+                <path d="M0,0 C-32,-18 -60,-48 -80,-78 C-44,-66 -16,-40 0,0Z" fill="url(#leafMain)" transform="rotate(118)" />
+              </g>
+              <!-- Inner fresh leaves -->
+              <g>
+                <path d="M0,0 C-24,-14 -44,-38 -56,-62 C-32,-50 -12,-30 0,0Z" fill="url(#leafLight)" transform="rotate(138)" />
+                <path d="M0,0 C-24,-14 -44,-40 -58,-64 C-32,-52 -12,-30 0,0Z" fill="url(#leafLight)" transform="rotate(196)" />
+                <path d="M0,0 C-24,-14 -42,-36 -54,-60 C-30,-48 -12,-28 0,0Z" fill="url(#leafLight)" transform="rotate(250)" />
+                <path d="M0,0 C-24,-14 -42,-36 -54,-58 C-30,-48 -12,-28 0,0Z" fill="url(#leafLight)" transform="rotate(308)" />
+                <path d="M0,0 C-22,-14 -40,-34 -52,-56 C-28,-46 -12,-28 0,0Z" fill="url(#leafLight)" transform="rotate(6)" />
+                <path d="M0,0 C-22,-14 -40,-34 -52,-56 C-28,-46 -12,-28 0,0Z" fill="url(#leafLight)" transform="rotate(68)" />
+              </g>
+              <!-- Tiny core bud -->
+              <circle cx="0" cy="0" r="14" fill="#9bf04f" />
+              <circle cx="-2" cy="-2" r="7" fill="#c9fb7e" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- Subtle floating hint -->
+        <div class="desk-hint-bar" aria-hidden="true">
+          <span class="hint-pulse"></span>
+          <span>Click any desk item to inspect — or scroll down for the full portfolio</span>
+        </div>
+
+        <!-- Desk Grid Stage -->
+        <div class="desk-stage">
+          <!-- LEFT CARD: About Me + Polaroid Photo -->
+          <article class="desk-item desk-about-wrap">
+            <div class="paper-backing kraft-backing" aria-hidden="true"></div>
+            <div class="desk-card about-card" data-open-modal="about" role="button" tabindex="0" aria-label="Open About Me details">
+              <div class="about-polaroid" aria-hidden="true">
+                <span class="masking-tape"></span>
+                <div class="polaroid-img-wrap">
+                  <img src="assets/yamini-profile.jpg" alt="Portrait of Yamini Singh" />
+                </div>
+                <span class="polaroid-caption">Faridabad, IN</span>
+              </div>
+
+              <div class="about-copy">
+                <h1 class="desk-serif name-heading">Yamini<br />Singh</h1>
+                <p class="desk-subtitle">About me</p>
+                <p class="about-role-line">AI / ML &amp; GenAI Engineer</p>
+                <p class="desk-body-copy">
+                  M.Tech CSE @ Thapar ('26) building multilingual retrieval systems, Document AI pipelines,
+                  and enterprise LLM agents. Published IGI Global co-author with R&amp;D experience at
+                  STMicroelectronics &amp; CSIR.
+                </p>
+                <button type="button" class="pill-info-btn" data-open-modal="about">+ INFO</button>
+              </div>
+              <div class="paper-footer-mark" aria-hidden="true">
+                <span>AI/ML</span><span>•</span><span>GenAI</span><span>•</span><span>RAG</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CENTER CARD: Work Experience -->
+          <article class="desk-item desk-exp-wrap">
+            <div class="paper-backing white-stack-back" aria-hidden="true"></div>
+            <div class="desk-card exp-card" data-open-modal="experience" role="button" tabindex="0" aria-label="Open Work Experience details">
+              <div class="scalloped-seal" aria-hidden="true" title="3 Internships">
+                <span>3</span>
+                <small>roles</small>
+              </div>
+              <h2 class="desk-serif section-card-title">Experience</h2>
+              <p class="desk-subtitle">Internships &amp; applied R&amp;D</p>
+              <p class="desk-body-copy">
+                From enterprise text-to-SQL agents at <strong>STMicroelectronics</strong> and Keras churn
+                modeling at <strong>Afame Technologies</strong> to deep learning &amp; GAN research at
+                <strong>CSIR Chandigarh</strong>.
+              </p>
+              <ul class="exp-mini-list">
+                <li><span>STMicroelectronics</span><small>'25–'26</small></li>
+                <li><span>Afame Technologies</span><small>2024</small></li>
+                <li><span>CSIR Chandigarh</span><small>2023</small></li>
+              </ul>
+              <button type="button" class="pill-info-btn" data-open-modal="experience">+ INFO</button>
+            </div>
+          </article>
+
+          <!-- RIGHT CARD: Education Ruled Index Card -->
+          <article class="desk-item desk-edu-wrap">
+            <div class="paper-backing mini-photo-backing" aria-hidden="true">
+              <div class="mini-photo-inner"></div>
+            </div>
+            <div class="desk-card edu-card" data-open-modal="education" role="button" tabindex="0" aria-label="Open Education, Publications and Awards details">
+              <h2 class="desk-serif edu-title">Education</h2>
+              <p class="desk-subtitle">CS &amp; Health Informatics</p>
+              <p class="desk-body-copy">
+                <strong>Thapar Institute ('26)</strong> — M.Tech CSE<br />
+                <strong>VIT Bhopal ('24)</strong> — B.Tech CSE<br />
+                <span class="edu-note-accent">IGI Global Author &amp; 2× Awardee</span>
+              </p>
+              <button type="button" class="pill-info-btn" data-open-modal="education">+ INFO</button>
+              <!-- Hand-drawn blue curved arrow pointing to + INFO -->
+              <svg class="hand-arrow" viewBox="0 0 90 90" fill="none" aria-hidden="true">
+                <path
+                  d="M66 10 C80 34, 72 64, 34 74"
+                  stroke="#3b82c4"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M44 65 L32 74 L46 81"
+                  stroke="#3b82c4"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </article>
+
+          <!-- BOTTOM LEFT: Interactive White Keyboard with Social Keycaps -->
+          <div class="desk-item desk-keyboard-wrap">
+            <div class="keyboard-body" role="group" aria-label="Social and contact links keyboard">
+              <div class="kb-row kb-row-top">
+                <span class="kb-key kb-sm">esc</span>
+                <span class="kb-key kb-sm">F1</span>
+                <span class="kb-key kb-sm">F2</span>
+                <span class="kb-key kb-sm">F3</span>
+                <span class="kb-key kb-sm">F4</span>
+                <span class="kb-key kb-sm">F5</span>
+                <!-- Interactive Social Keycaps (matches reference!) -->
+                <a
+                  href="https://www.linkedin.com/in/yaminisingh0603"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="kb-key kb-social"
+                  data-tooltip="LinkedIn"
+                  aria-label="Open LinkedIn profile"
+                >
+                  <span class="kb-in">in</span>
+                </a>
+                <a
+                  href="https://github.com/yamica0603"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="kb-key kb-social"
+                  data-tooltip="GitHub"
+                  aria-label="Open GitHub profile"
+                >
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.06.78 2.13v3.16c0 .3.21.66.79.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                </a>
+                <button
+                  type="button"
+                  class="kb-key kb-social"
+                  data-copy="yamini.singh2208@gmail.com"
+                  data-copy-label="Email copied!"
+                  data-tooltip="Copy Email"
+                  aria-label="Copy email address"
+                >
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                </button>
+                <a
+                  href="https://www.igi-global.com/chapter/ai-powered-assistive-solution-for-navigation-of-visually-impaired-persons/401738"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="kb-key kb-social"
+                  data-tooltip="IGI Paper"
+                  aria-label="Open IGI Global book chapter"
+                >
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                </a>
+                <a
+                  href="assets/Yamini_Singh_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="kb-key kb-social"
+                  data-tooltip="Resume PDF"
+                  aria-label="Open Resume PDF"
+                >
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </a>
+                <span class="kb-key kb-sm">del</span>
+              </div>
+              <div class="kb-row">
+                <span class="kb-key">Q</span><span class="kb-key">W</span><span class="kb-key">E</span><span class="kb-key">R</span><span class="kb-key">T</span><span class="kb-key">Y</span><span class="kb-key">U</span><span class="kb-key">I</span><span class="kb-key">O</span><span class="kb-key">P</span><span class="kb-key kb-wide">tab</span>
+              </div>
+              <div class="kb-row">
+                <span class="kb-key kb-wide">caps</span><span class="kb-key">A</span><span class="kb-key">S</span><span class="kb-key">D</span><span class="kb-key">F</span><span class="kb-key">G</span><span class="kb-key">H</span><span class="kb-key">J</span><span class="kb-key">K</span><span class="kb-key">L</span><span class="kb-key kb-wide">return</span>
+              </div>
+              <div class="kb-row">
+                <span class="kb-key kb-xl">shift</span><span class="kb-key">Z</span><span class="kb-key">X</span><span class="kb-key">C</span><span class="kb-key">V</span><span class="kb-key">B</span><span class="kb-key">N</span><span class="kb-key">M</span><span class="kb-key">,</span><span class="kb-key">.</span><span class="kb-key kb-xl">shift</span>
+              </div>
+              <div class="kb-row">
+                <span class="kb-key">fn</span><span class="kb-key">ctrl</span><span class="kb-key">opt</span><span class="kb-key kb-cmd">cmd</span><span class="kb-key kb-space"></span><span class="kb-key kb-cmd">cmd</span><span class="kb-key">opt</span><span class="kb-key">←</span><span class="kb-key">→</span>
+              </div>
+            </div>
+            <p class="prop-label">Connect via the blue keys ↗</p>
+          </div>
+
+          <!-- BOTTOM CENTER: Classic Blue Ballpoint Pen -->
+          <div class="desk-item desk-pen-wrap">
+            <button
+              type="button"
+              class="ballpoint-pen"
+              data-copy="yamini.singh2208@gmail.com"
+              data-copy-label="Copied yamini.singh2208@gmail.com"
+              aria-label="Copy Yamini's email address"
+              title="Click to copy email"
+            >
+              <span class="pen-tip-metal"></span>
+              <span class="pen-cone"></span>
+              <span class="pen-barrel">
+                <span class="pen-ink-tube"></span>
+                <span class="pen-shine"></span>
+              </span>
+              <span class="pen-plug"></span>
+              <span class="pen-clip"></span>
+            </button>
+          </div>
+
+          <!-- BOTTOM RIGHT: White Wireless Mouse -> Skills Button -->
+          <div class="desk-item desk-mouse-wrap">
+            <button
+              type="button"
+              class="wireless-mouse"
+              data-open-modal="skills"
+              aria-label="Open Skills & Tools modal"
+            >
+              <span class="mouse-seam" aria-hidden="true"></span>
+              <span class="desk-circle-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>
+              </span>
+            </button>
+            <span class="prop-label">Skills &amp; Tools</span>
+          </div>
+
+          <!-- BOTTOM FAR RIGHT: White Smartphone -> Projects Showcase -->
+          <div class="desk-item desk-phone-wrap">
+            <a
+              href="#projects"
+              class="white-phone"
+              aria-label="Jump to interactive Projects showcase"
+            >
+              <span class="camera-island" aria-hidden="true">
+                <span class="cam-lens cam-1"></span>
+                <span class="cam-lens cam-2"></span>
+                <span class="cam-lens cam-3"></span>
+                <span class="cam-flash"></span>
+              </span>
+              <span class="phone-logo-mark" aria-hidden="true">YS</span>
+              <span class="desk-circle-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5" fill="currentColor"/><polyline points="21 15 16 10 5 21"/></svg>
+              </span>
+            </a>
+            <span class="prop-label">Projects (9)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 1: ABOUT ME & QUICK SNAPSHOT
+         ============================================================ -->
+    <section class="portfolio-section" id="about">
+      <div class="section-inner">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">01 · Profile</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <a href="assets/Yamini_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer" class="outline-pill-btn">
+            View Full Resume PDF ↗
+          </a>
+        </div>
+
+        <div class="about-grid">
+          <div class="paper-panel about-story-panel">
+            <p class="lead-text" id="aboutLead"></p>
+            <div class="about-paragraphs" id="aboutParagraphs"></div>
+            <div class="contact-inline-row">
+              <a href="mailto:yamini.singh2208@gmail.com" class="contact-chip">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                yamini.singh2208@gmail.com
+              </a>
+              <button type="button" class="contact-chip copy-trigger" data-copy="yamini.singh2208@gmail.com" data-copy-label="Email copied to clipboard!">
+                Copy Email
+              </button>
+              <a href="tel:+918383087822" class="contact-chip">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                +91 8383087822
+              </a>
+              <span class="contact-chip muted-chip">📍 Faridabad, India</span>
+            </div>
+          </div>
+
+          <div class="stats-stack" id="statsStack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: INTERACTIVE TECHNICAL SKILLS
+         ============================================================ -->
+    <section class="portfolio-section section-ruled-tint" id="skills">
+      <div class="section-inner">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">02 · Toolkit</p>
+            <h2 class="section-title">Skills &amp; Technologies</h2>
+          </div>
+          <p class="section-caption">Filter by focus area or click any skill card</p>
+        </div>
+
+        <div class="filter-pills" id="skillFilters" role="tablist" aria-label="Filter skills by category"></div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: INTERACTIVE WORK EXPERIENCE TIMELINE
+         ============================================================ -->
+    <section class="portfolio-section" id="experience">
+      <div class="section-inner">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">03 · Career</p>
+            <h2 class="section-title">Work Experience</h2>
+          </div>
+          <p class="section-caption">Click any role card to expand or collapse details</p>
+        </div>
+
+        <div class="timeline-list" id="experienceTimeline"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: INTERACTIVE PROJECTS (3 Featured + View More!)
+         ============================================================ -->
+    <section class="portfolio-section section-wood-band" id="projects">
+      <div class="section-inner">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">04 · Portfolio</p>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <p class="section-caption">Top 3 highlighted in front — expand to explore all 9</p>
+        </div>
+
+        <!-- 3 Featured Projects right in front -->
+        <div class="projects-grid featured-grid" id="featuredProjectsGrid"></div>
+
+        <!-- View More Toggle Control -->
+        <div class="view-more-bar">
+          <button
+            type="button"
+            class="pill-info-btn pill-large"
+            id="viewMoreBtn"
+            aria-expanded="false"
+            aria-controls="moreProjectsDrawer"
+          >
+            + VIEW MORE PROJECTS (6)
+          </button>
+        </div>
+
+        <!-- Collapsible "View More" Drawer with interactive filters -->
+        <div class="more-projects-drawer" id="moreProjectsDrawer" hidden>
+          <div class="drawer-header-bar">
+            <div>
+              <h3 class="drawer-title">More Projects from GitHub</h3>
+              <p class="drawer-subtitle">Additional GenAI, medical imaging &amp; ML builds</p>
+            </div>
+            <div class="filter-pills compact-pills" id="projectFilters" role="tablist" aria-label="Filter additional projects"></div>
+          </div>
+          <div class="projects-grid more-grid" id="moreProjectsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: EDUCATION, PUBLICATIONS & CERTIFICATIONS
+         ============================================================ -->
+    <section class="portfolio-section" id="education">
+      <div class="section-inner">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">05 · Credentials</p>
+            <h2 class="section-title">Education, Publications &amp; Awards</h2>
+          </div>
+        </div>
+
+        <div class="edu-pub-grid">
+          <div class="paper-panel ruled-surface">
+            <h3 class="panel-heading">Academic Background</h3>
+            <div class="edu-list" id="educationList"></div>
+          </div>
+
+          <div class="paper-panel">
+            <h3 class="panel-heading">Publications &amp; Achievements</h3>
+            <div class="awards-list" id="awardsList"></div>
+          </div>
+        </div>
+
+        <div class="certifications-band">
+          <h3 class="panel-heading">Certifications</h3>
+          <div class="cert-grid" id="certGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <h2 class="desk-serif footer-name">Yamini Singh</h2>
+        <p>AI / ML Engineer &amp; GenAI Developer · Faridabad, India</p>
+      </div>
+      <div class="footer-actions">
+        <a href="https://www.linkedin.com/in/yaminisingh0603" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn ↗</a>
+        <a href="https://github.com/yamica0603" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub ↗</a>
+        <a href="https://www.igi-global.com/chapter/ai-powered-assistive-solution-for-navigation-of-visually-impaired-persons/401738" target="_blank" rel="noopener noreferrer" class="footer-link">IGI Paper ↗</a>
+        <button type="button" class="footer-link footer-btn" data-copy="yamini.singh2208@gmail.com" data-copy-label="Email copied!">Copy Email</button>
+        <a href="assets/Yamini_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer" class="pill-info-btn">Resume PDF</a>
+      </div>
+    </div>
+    <p class="footer-note">Designed as an interactive flat-lay desktop portfolio · Built for Yamini Singh</p>
+  </footer>
+
+  <!-- Shared Interactive Paper Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-paper" id="modalPaper" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
